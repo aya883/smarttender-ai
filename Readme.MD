@@ -1,4 +1,6 @@
 ✨ Features
+
+
 🔍 Module 1  Tender Detection & Analysis
 Upload a tender PDF or paste text and instantly get:
 
@@ -34,30 +36,45 @@ LayerTechnologyFrontendStreamlitLLMGroq API — llama-3.3-70b-versatilePDF Proce
 │  Tender PDF │ Tender Text │ CV PDF │ Profile │
 └──────────────────────┬──────────────────────┘
                        ▼
+
+
 ┌─────────────────────────────────────────────┐
 │           ② PROCESSING LAYER                │
 │   PyMuPDF extraction → Chunking → Prompting │
 └──────────────────────┬──────────────────────┘
                        ▼
+
+
 ┌─────────────────────────────────────────────┐
 │         ③ AI ENGINE (Groq Cloud)            │
 │       llama-3.3-70b-versatile               │
 │     Structured JSON output (~300 tok/s)     │
 └──────────────────────┬──────────────────────┘
                        ▼
+
+
 ┌──────────────────────────────────────────────────────┐
 │                ④ APPLICATION MODULES                 │
 │  Tender Analysis │ CV Matching │ Document Generation │
 └──────────────────────┬───────────────────────────────┘
                        ▼
+
+
 ┌─────────────────────────────────────────────┐
 │              ⑤ OUTPUT LAYER                 │
 │   Streamlit Dashboard + JSON Export         │
 └─────────────────────────────────────────────┘
 
+
+
+
 🎬 Demo
 
+
+
 📺 Watch the full demo here:
+
+
 https://drive.google.com/drive/folders/1s1WyBLtdbWDIcaNRwWw5WTUU0pj2QLNt?usp=sharing
 
 
